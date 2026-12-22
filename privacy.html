@@ -17,6 +17,12 @@
   <p>Gemme needs access to your photo library to find duplicates, similar shots, screenshots and large videos. It analyses your photos on your device with Apple's built-in Vision framework. Photos, thumbnails and analysis results are never uploaded, shared or sent anywhere. The analysis results are stored only in the app's own storage on your device so the next scan is faster, are excluded from backups, and are removed when you delete the app.</p>
   <p>Photos are only deleted when you tap Delete and confirm in the iOS dialog. Deleted items go to the Recently Deleted album in Photos, where you can restore them for 30 days.</p>
 
+  <h2>Face data</h2>
+  <p>Gemme does not collect, store or send face data. Two features look at faces, both entirely on your device with Apple's Vision and Core Image frameworks:</p>
+  <p><strong>Choosing the best photo.</strong> While scanning, Gemme asks Vision how well each face is captured (eyes open, sharp, well framed). Only a single average quality number per photo is kept, in the saved scan on your device, so Gemme can suggest which shot to keep. No face image, outline, landmark or template is stored.</p>
+  <p><strong>Merge faces.</strong> When you tap Merge faces, Gemme finds the faces in photos of the same moment and blends each person's best face into one photo. The face positions are held in memory only while the merge runs and are discarded when you close it. The merged photo is saved to your library only if you tap Save.</p>
+  <p>Face data is never uploaded, shared with any third party, used for identification or recognition, or used for advertising. It is not sent to TelemetryDeck: the anonymous usage counts contain no photos and no face information. Because nothing is stored beyond the quality number, there is nothing to retain or delete; deleting the app removes the saved scan.</p>
+
   <h2>Anonymous usage counts</h2>
   <p>Gemme has no account, no advertising and no tracking. To see whether the app is used and where people get stuck, it sends a few anonymous usage signals through TelemetryDeck, a privacy-first analytics service run by TelemetryDeck GmbH in Germany. The signals are: that the app was opened, that a scan finished (with the number of photos as a rough range such as "201-1000"), that a clean-up happened (item count as a rough range), that the purchase screen was shown, that a purchase was completed (yearly or lifetime), and that merged faces were saved. We never send photos, thumbnails, file names, places, dates, contacts or anything else from your library. Each signal also carries basic device details (device type, system and app version, language). Signals are tied to a random, anonymized ID for this installation that nobody can trace back to you. TelemetryDeck does not store IP addresses and uses no cookies or tracking technologies. We do not use the data for advertising and do not share it with anyone else.</p>
   <p>Cleaning up works fully offline; the usage signals are sent whenever the phone is online.</p>
@@ -26,7 +32,7 @@
 
   <h2>Contact</h2>
   <p>Sjøbeck Digital, Denmark — <a href="mailto:christian@sjobeckdigital.dk">christian@sjobeckdigital.dk</a></p>
-  <p>Last updated: 19 December 2026</p>
+  <p>Last updated: 22 December 2026</p>
 
   <footer><a href="./">Home</a><a href="support.html">Support</a></footer>
 </main>
